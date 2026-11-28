@@ -1,0 +1,6 @@
+[
+  { "file": "1-overview.jpg", "path": "#/overview?q=inflation", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-population.jpg", "path": "#/population?born=1975", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-prefectures.jpg", "path": "#/prefectures?show=aged&p=Akita", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone-prices.jpg", "path": "#/prices", "viewport": { "width": 390, "height": 844 } }
+]
