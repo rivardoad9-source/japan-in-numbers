@@ -1,6 +1,8 @@
 # Kazu · Japan in numbers
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-national%20statistics%20site-b23a26)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/rivardoad9-source/japan-in-numbers/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/rivardoad9-source/japan-in-numbers/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1f2633)](LICENSE)
 ![No build step](https://img.shields.io/badge/build-none-4e7040)
 ![First load](https://img.shields.io/badge/first%20load-6%20KB%20gzip-2b4a7a)
