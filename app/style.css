@@ -80,7 +80,16 @@ a.kpi:hover { border-top-color: var(--accent); }
 .page-overview .hero h1 { font-size: 28px; }
 .page-overview .kpis { margin-bottom: 10px; }
 .page-overview .grid3 .panel { padding: 10px 12px; }
-.mapp svg { max-height: 268px; }
+.stamp { margin: 10px 0 0; font-size: 13px; color: #c9ccd6; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tools a { background: #ffffff14; border: 1px solid #ffffff3a; border-radius: 7px; padding: 3px 8px; font-size: 13px; color: #fff; text-decoration: none; font-weight: 600; }
+.tools a:hover { background: var(--accent); border-color: var(--accent); }
+.btn.sm { padding: 3px 10px; font-size: 13px; }
+.ledger-t td, .ledger-t th { padding: 3px 4px; font-size: 13px; }
+.ledger-t td:first-child { white-space: normal; }
+.ledger-t td:nth-child(3), .ledger-t td:nth-child(4) { color: var(--muted); }
+.page-overview .ph { flex-wrap: wrap; }
+.page-overview .seg button { padding: 3px 8px; font-size: 12.5px; }
 .stack { display: grid; gap: 12px; align-content: start; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; min-width: 0; display: flex; flex-direction: column; }
 .ph { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
